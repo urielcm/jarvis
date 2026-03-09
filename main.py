@@ -111,11 +111,11 @@ device.set_version(float(device_info.get("version", "3.3")))
 
 if action == "on":
     print("Encendiendo", device_name)
-    device.turn_on()
+    device.set_status(True, 20)
 
 elif action == "off":
     print("Apagando", device_name)
-    device.turn_off()
+    device.set_status(False, 20)
 
 else:
     print("Acción no válida")
